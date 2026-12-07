@@ -130,7 +130,25 @@ The performance of FinBERT was compared with a traditional machine learning appr
 
 These results are based on the Financial PhraseBank dataset and the notebook's evaluation split. Potential overlap with FinBERT's pretraining data means that performance on completely independent financial news should be evaluated separately.
 
+## 📊 Project Visualizations
 
+### 1. Financial News Sentiment Distribution
+
+This visualization represents the distribution of positive, negative, and neutral financial news samples.
+
+![Sentiment Distribution](images/sentiment_distribution.png)
+
+### 2. Model Performance Comparison
+
+Comparison of FinBERT and TF-IDF + Logistic Regression based on accuracy and macro F1-score.
+
+![Model Performance](images/model_performance_comparison.png)
+
+### 3. Confusion Matrix Comparison
+
+Confusion matrices showing the classification performance of both models across sentiment categories.
+
+![Confusion Matrix](images/confusion_matrix_comparison.png)
 
 ## 👩‍💻 Author
 
