@@ -103,6 +103,34 @@ jupyter notebook
 ```
 
 5. Open and execute the project notebook.
+   ## 📊 Experimental Results
+
+The performance of FinBERT was compared with a traditional machine learning approach using TF-IDF and Logistic Regression.
+
+### Model Performance Comparison
+
+| Evaluation Metric | FinBERT | TF-IDF + Logistic Regression |
+|---|---:|---:|
+| Accuracy | 96.90% | 86.50% |
+| Macro F1-Score | 0.9593 | 0.8056 |
+
+### Dataset Information
+
+- Total Samples: 2,259
+- Training/Reference Samples: 1,807
+- Testing Samples: 452
+
+### Key Findings
+
+- FinBERT achieved higher classification accuracy than the traditional machine learning baseline.
+- The domain-specific pretrained transformer model demonstrated strong performance in financial sentiment classification.
+- TF-IDF + Logistic Regression provided a useful baseline for comparison.
+
+### Important Limitation
+
+These results are based on the Financial PhraseBank dataset and the notebook's evaluation split. Potential overlap with FinBERT's pretraining data means that performance on completely independent financial news should be evaluated separately.
+
+
 
 ## 👩‍💻 Author
 
